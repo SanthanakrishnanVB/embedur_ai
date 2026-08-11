@@ -1,0 +1,12 @@
+2026-07-14 08:00:12 [AuthService] INFO: User login attempt successful for user_id=402.
+2026-07-14 08:02:45 [Database] WARNING: Connection pool reaching 90% capacity limit.
+2026-07-14 08:03:11 [AuthService] ERROR: Failed password attempt limit exceeded. Account locked.
+2026-07-14 08:05:22 [PaymentGateway] ERROR: API timeout during transaction processing.
+2026-07-14 08:06:01 [Database] ERROR: Connection timeout on query 'SELECT * FROM users'.
+2026-07-14 08:10:14 [AuthService] WARNING: Slow response time detected (1200ms).
+2026-07-14 08:12:30 [Inventory] INFO: Stock level checked for item_id=9031.
+2026-07-14 08:15:45 [PaymentGateway] ERROR: Card verification failed (Incorrect CVV).
+2026-07-14 08:18:19 [Database] WARNING: Slow query detected on 'orders' table.
+2026-07-14 08:20:00 [NotificationService] WARNING: SMS gateway queue is backing up.
+2026-07-14 08:22:15 [AuthService] ERROR: Invalid token parsing attempt.
+2026-07-14 08:25:33 [Database] ERROR: Deadlock detected, transaction aborted.

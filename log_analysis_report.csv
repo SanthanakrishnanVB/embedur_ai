@@ -1,0 +1,7 @@
+Module,LogLevel,Frequency
+AuthService,ERROR,2
+Database,ERROR,2
+Database,WARNING,2
+PaymentGateway,ERROR,2
+AuthService,WARNING,1
+NotificationService,WARNING,1
